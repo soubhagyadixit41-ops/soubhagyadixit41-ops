@@ -57,11 +57,8 @@ I enjoy building practical software, exploring AI-powered solutions, and turning
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 
-**Machine Learning:** Supervised Learning · Classification · Regression · Ensemble Learning · Feature Engineering · Model Selection & Evaluation · Time-Series Validation · Anomaly Detection
 
-**Generative AI:** Large Language Models (LLMs) · Retrieval-Augmented Generation (RAG) · TF-IDF Retrieval · LLM Integration
 
-**Model Explainability & Optimization:** SHAP · Hyperparameter Optimization with Optuna
 
 ### Visualization
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
